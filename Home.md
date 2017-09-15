@@ -12,4 +12,4 @@ Zooview 是一款 zookeeper 的 web 管理工具
 
 ## 权限系统介绍
 
-- [权限管理设计](Docs/Authority-zh.md)
+- [权限管理设计](/Docs/Authority-zh.md)
